@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Desktop Pet · 桌宠制作"
+  short_description: "Research, animate, and extend an editable desktop pet"
+  default_prompt: "Use $build-desktop-pet to build a Mac desktop pet from my reference images."
